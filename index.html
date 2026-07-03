@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Val Lavryk — Motion Designer</title>
+    <meta
+      name="description"
+      content="Val Lavryk is a motion designer crafting bold animations and visual stories for global brands."
+    />
+    <meta name="author" content="Val Lavryk" />
+    <meta property="og:title" content="Val Lavryk — Motion Designer" />
+    <meta
+      property="og:description"
+      content="High-quality motion design and animation that communicates, connects and inspires."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Val Lavryk — Motion Designer" />
+    <meta
+      property="twitter:description"
+      content="High-quality motion design and animation that communicates, connects and inspires."
+    />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          var m = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var d = t ? t === "dark" : m;
+          if (d) document.documentElement.classList.add("dark");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
